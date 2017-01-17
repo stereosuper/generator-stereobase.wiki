@@ -1,1 +1,1 @@
-Welcome to the generator-stereobase wiki!
+Welcome to the Stéréosuper Guidelines!
