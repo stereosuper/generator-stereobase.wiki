@@ -29,3 +29,19 @@
 - Prefer line comments (// in Sass-land) to block comments
 - Prefer comments on their own line. Avoid end-of-line comments
 - Write detailed comments for code that isn't self-documenting (z-index, compatibility or browser-specific hacks...)
+
+# Border
+
+Use 0 instead of none to specify that a style has no border.
+
+**Bad**
+
+    .foo {
+        border: none;
+    }
+
+**Good**
+
+    .foo{
+        border: 0;
+    }
