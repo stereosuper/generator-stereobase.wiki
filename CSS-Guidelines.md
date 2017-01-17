@@ -64,24 +64,9 @@ Use 0 instead of none to specify that a style has no border.
 
 ## Ordering
 
-List all standard property declarations, anything that isn't an @include or a nested selector, in the order detailed above.
-
-    .btn-green {
-        background: green;
-        font-weight: bold;
-        // ...
-    }
-
-Grouping @includes at the end makes it easier to read the entire selector.
-
-    .btn-green {
-        background: green;
-        font-weight: bold;
-        @include transition(background 0.5s ease);
-        // ...
-    }
-
-Nested selectors, if necessary, go last, and nothing goes after them.
+- List all standard property declarations, anything that isn't an @include or a nested selector, in the order detailed above.
+- Grouping @includes at the end makes it easier to read the entire selector.
+- Nested selectors, if necessary, go last, and nothing goes after them.
 
     .btn {
         background: green;
