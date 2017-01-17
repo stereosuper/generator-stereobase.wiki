@@ -3,7 +3,6 @@
 ## Formatting
 
 - Try **not to use ID selectors**: they should be used only for JS purpose
-- Use **tabs (4 spaces)** for indentation
 - Use **dashes** instead of camelCasing, underscore or PasalCasing in class names
 - Put closing braces } of rule declarations on a new line
 - In properties, put a space after, but not before, the : character
@@ -33,7 +32,11 @@ Try to **use IDs when the element is used in JS**. If you must use a class, avoi
 
 ## Ordering
 
-Put first the box properties (display, width, height...), then the position properties (position, margin...), then the others properties that could have an impact on the element width (such as font-size, font-weight...) and finally everything else.
+Put **first the box properties** (display, width, height...), then the **position properties** (position, margin...), then the others properties that could have an impact on the element width (such as font-size, font-weight...) and finally everything else.
+
+## Class naming
+
+...
 
 ## Comments
 
