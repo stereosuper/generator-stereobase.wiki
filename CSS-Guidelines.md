@@ -23,6 +23,11 @@
         border: 2px solid white;
     }
 
+# JavaScript hooks
+
+Try to use IDs when the element is used in JS. If you must use a class, avoid binding to the same class in both your CSS and JS. You should use JS-specific classes to bind to, prefixed with .js-:
+
+`<button class="btn js-request">Request</button>`
 
 # Comments
 
