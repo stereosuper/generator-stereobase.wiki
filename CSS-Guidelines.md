@@ -1,4 +1,6 @@
-# Formatting
+# CSS
+
+## Formatting
 
 - Try **not to use ID selectors**: they should be used only for JS purpose
 - Use **tabs (4 spaces)** for indentation
@@ -23,19 +25,23 @@
         border: 2px solid white;
     }
 
-# JavaScript hooks
+## JavaScript hooks
 
 Try to **use IDs when the element is used in JS**. If you must use a class, avoid binding to the same class in both your CSS and JS. You should use JS-specific classes to bind to, prefixed with .js-:
 
 `<button class="btn js-request">Request</button>`
 
-# Comments
+## Ordering
+
+Put first the box properties (display, width, height...), then the position properties (position, margin...), then the others properties that could have an impact on the element width (such as font-size, font-weight...) and finally everything else.
+
+## Comments
 
 - Prefer line comments (// in Sass-land) to block comments
 - Prefer comments on their own line. Avoid end-of-line comments
 - Write detailed comments for code that isn't self-documenting (z-index, compatibility or browser-specific hacks...)
 
-# Border
+## Border
 
 Use 0 instead of none to specify that a style has no border.
 
@@ -50,3 +56,5 @@ Use 0 instead of none to specify that a style has no border.
     .foo{
         border: 0;
     }
+
+# SASS
