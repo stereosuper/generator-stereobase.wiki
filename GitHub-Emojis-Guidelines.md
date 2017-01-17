@@ -1,19 +1,17 @@
-:construction_worker: Generator / npm / gulp / bower
-`:construction_worker:`
+:construction_worker: Generator / npm / gulp / bower `:construction_worker:`
 
-:package: Import base
+:package: Import base `:package:`
 
+:art: Write / modify code `:art:`
 
-:art: Write / modify code
+:bug: Bug fix `:bug:`
 
-:bug: Bug fix
+:books: Import libraries / plugins `:books:`
 
-:books: Import libraries / plugins
+:racehorse: Performance fix `:racehorse:`
 
-:racehorse: Performance fix
+:fire: Remove files `:fire:`
 
-:fire: Remove files
+:stars: Add images `:stars:`
 
-:stars: Add images
-
-:memo: Write documentation
+:memo: Write documentation `:memo:`
