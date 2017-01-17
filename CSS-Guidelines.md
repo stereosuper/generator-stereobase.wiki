@@ -9,12 +9,12 @@
 
 **Bad**
 
-`.avatar{
-    border-radius:50%;
-    border:2px solid white; }
-#lol-no {
-  // ...
-}`
+    .avatar{
+        border-radius:50%;
+        border:2px solid white; }
+    #lol-no {
+      // ...
+    }
 
 **Good**
 
