@@ -75,4 +75,4 @@ Use 0 instead of none to specify that a style has no border.
         .icon {
             margin-right: 10px;
         }
-    }
+     }
