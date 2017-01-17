@@ -28,6 +28,4 @@
 
 - Prefer line comments (// in Sass-land) to block comments
 - Prefer comments on their own line. Avoid end-of-line comments
-- Write detailed comments for code that isn't self-documenting:
-    - Uses of z-index
-    - Compatibility or browser-specific hacks
+- Write detailed comments for code that isn't self-documenting (z-index, compatibility or browser-specific hacks...)
