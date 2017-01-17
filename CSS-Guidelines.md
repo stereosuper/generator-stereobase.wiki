@@ -69,7 +69,8 @@ Use 0 instead of none to specify that a style has no border.
 - Nested selectors, if necessary, go last, and nothing goes after them.
 
 Example
-    .btn {
+
+    .btn{
         background: green;
         font-weight: bold;
         @include transition(background 0.5s ease);
