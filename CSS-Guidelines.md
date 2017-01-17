@@ -1,20 +1,20 @@
 # Formatting
 
-- Use tabs (4 spaces) for indentation
-- Prefer dashes over camelCasing, underscore or PasalCasing in class names
 - Try not to use ID selectors: they should be used only for JS purpose
-- In properties, put a space after, but not before, the : character.
+- Use tabs (4 spaces) for indentation
+- Use dashes instead of camelCasing, underscore or PasalCasing in class names
 - Put closing braces } of rule declarations on a new line
+- In properties, put a space after, but not before, the : character
 - Put blank lines between rule declarations
 
 **Bad**
 
-`.avatar{`
-    `border-radius:50%;`
-    `border:2px solid white; }`
-`#lol-no {`
-  `// ...`
-`}`
+`.avatar{
+    border-radius:50%;
+    border:2px solid white; }
+#lol-no {
+  // ...
+}`
 
 **Good**
 
