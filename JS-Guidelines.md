@@ -26,7 +26,7 @@ The examples are written in jQuery but the guidelines are also valid in VanillaJ
 **Bad**
 
     $('body').addClass('hello');
-    $('body').happend('Hello!');
+    $('body').append('Hello!');
 
 **Good**
 
