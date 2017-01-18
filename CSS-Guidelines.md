@@ -56,7 +56,7 @@ Use 0 instead of none to specify that a style has no border, and use shorthands 
 
 **Bad**
 
-    .foo {
+    .foo{
         padding: 20px 30px 40px 30px;
         border: none;
         margin: 50px 50px 50px 50px;
@@ -88,7 +88,7 @@ Try avoiding the use of px. Font-size should be in rem or em, margin in em, widt
 
 - List all standard property declarations, anything that isn't an @include or a nested selector, in the order detailed above.
 - Grouping @includes at the end makes it easier to read the entire selector.
-- Nested selectors, if necessary, go last, and nothing goes after them.
+- Nested selectors, **if necessary**, go last, and nothing goes after them.
 
 **Example**
 
@@ -103,3 +103,25 @@ Try avoiding the use of px. Font-size should be in rem or em, margin in em, widt
             margin-right: 10px;
         }
      }
+
+## Nested selectors
+
+**Do not nest selectors more than three levels deep!**
+
+    .container{
+        .content{
+            .title{
+                // STOP!
+            }
+        }
+    }
+
+When selectors become this long, you're likely writing CSS that is:
+
+- Strongly coupled to the HTML (fragile) —OR—
+- Overly specific (powerful) —OR—
+- Not reusable
+
+**Again: never nest ID selectors!**
+
+If you must use an ID selector in the first place (and you should really try not to), they should never be nested. If you find yourself doing this, you need to revisit your markup, or figure out why such strong specificity is needed. If you are writing well formed HTML and CSS, you should never need to do this.
