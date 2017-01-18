@@ -1,5 +1,9 @@
 The examples are written in jQuery but the guidelines are also valid in VanillaJS.
 
+# Formatting
+
+Use **camelCase** for naming you variables and functions;
+
 # Selectors
 
 **Use IDs to select elements used in JS**. This is better for performance and as we are not using IDs in CSS, it allows us to see directly in the HTML which elements are used in JS.
