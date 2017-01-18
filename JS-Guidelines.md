@@ -14,8 +14,7 @@ The examples are written in jQuery but the guidelines are also valid in VanillaJ
 
 **Good**
 
-    var i = 0;
-    var divElts;
+    var i = 0, divElts = '';
     for(i; i < 7; i++){
         divElts .= '<div></div>';
     }
