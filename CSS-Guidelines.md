@@ -48,7 +48,16 @@ Put **first the box properties** (display, width, height...), then the **positio
 
 ## Class naming
 
-...
+Your class name should tell you:
+- what type of thing it does
+- where it can be used
+- what (else) it might be related to
+
+If it's a generic class, you can use only the role to name it, like `.container`, `.title'.
+
+Then for more specific elements, put first its context, then its role: `.post-container`, `.post-title`, and stick to the same context name once you choose it.
+
+Try to use content related name rather than code related name: `.btn-error` is better than `.btn-red`.
 
 ## Shorthands
 
@@ -125,3 +134,5 @@ When selectors become this long, you're likely writing CSS that is:
 **Again: never nest ID selectors!**
 
 If you must use an ID selector in the first place (and you should really try not to), they should never be nested. If you find yourself doing this, you need to revisit your markup, or figure out why such strong specificity is needed. If you are writing well formed HTML and CSS, you should never need to do this.
+
+## Archtecture
