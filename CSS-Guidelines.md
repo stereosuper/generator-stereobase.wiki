@@ -34,15 +34,21 @@ Try to **use IDs when the element is used in JS**. If you must use a class, avoi
 
 Put **first the box properties** (display, width, height...), then the **position properties** (position, margin...), then the others properties that could have an impact on the element width (such as font-size, font-weight...) and finally everything else.
 
+**Example**
+
+    .btn{
+        display: inline-block;
+        padding: 20px;
+        border: 1px solid;
+        margin: 10px 0 0;
+        font-size: 2em;
+        background: red;
+        color: #000;
+    }
+
 ## Class naming
 
 ...
-
-## Comments
-
-- Prefer line comments (// in Sass-land) to block comments
-- Prefer comments on their own line. Avoid end-of-line comments
-- Write detailed comments for code that isn't self-documenting (z-index, compatibility or browser-specific hacks...)
 
 ## Shorthands
 
@@ -66,6 +72,12 @@ Use 0 instead of none to specify that a style has no border, and use shorthands 
         transition: 1s ease-in;
     }
 
+## Comments
+
+- Prefer line comments (// in Sass-land) to block comments
+- Prefer comments on their own line. Avoid end-of-line comments
+- Write detailed comments for code that isn't self-documenting (z-index, compatibility or browser-specific hacks...)
+
 # SASS
 
 ## Ordering
@@ -74,12 +86,15 @@ Use 0 instead of none to specify that a style has no border, and use shorthands 
 - Grouping @includes at the end makes it easier to read the entire selector.
 - Nested selectors, if necessary, go last, and nothing goes after them.
 
-Example
+**Example**
 
     .btn{
         background: green;
         font-weight: bold;
         @include transition(background 0.5s ease);
+        &.blue{
+            background: blue;
+        }
         .icon {
             margin-right: 10px;
         }
