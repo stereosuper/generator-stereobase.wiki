@@ -83,6 +83,8 @@ If you are using the same selector several times, keep it in a variable.
 
 In jQuery, prefer the `on()` function to bind events, rather than `click()`, `hover()`...
 
+Use `e.preventDefault()` instead of `return false`.
+
 Try to delegate all your events binding:
 https://learn.jquery.com/events/event-delegation/
 
