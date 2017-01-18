@@ -53,7 +53,7 @@ Your class name should tell you:
 - where it can be used
 - what (else) it might be related to
 
-If it's a generic class, you can use only the role to name it, like `.container`, `.title'.
+If it's a generic class, you can use only the role to name it, like `.container`, `.title`.
 
 Then for more specific elements, put first its context, then its role: `.post-container`, `.post-title`, and stick to the same context name once you choose it.
 
