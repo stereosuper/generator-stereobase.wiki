@@ -9,7 +9,7 @@ If you must use a class, add a specific class not used in CSS with the "js-" pre
 **Avoid excessive specificity**:
 https://learn.jquery.com/performance/optimize-selectors/
 
-Prefer the use of the "find" function.
+Prefer the use of the `find()` function.
 
 **Bad**
 
@@ -25,7 +25,7 @@ Prefer the use of the "find" function.
 
 # Events binding
 
-In jQuery, prefer the "on" function to bind events, rather than "click", "hover"...
+In jQuery, prefer the `on()` function to bind events, rather than `click()`, `hover()`...
 
 Try to delegate all your events binding:
 https://learn.jquery.com/events/event-delegation/
@@ -41,3 +41,9 @@ https://learn.jquery.com/events/event-delegation/
     $('#list').on('click', 'li', function(){
         // do something
     });
+
+# Loops
+
+Try to use the `map()`, `filter()`, `reduce()` functions instead of loops.
+
+When you have to use them, prefer the `foreach` (or `each` in jQuery) to `for' or `while`.
