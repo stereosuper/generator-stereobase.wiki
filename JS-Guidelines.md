@@ -57,3 +57,11 @@ When you have to use them, prefer the `foreach` (or `each` in jQuery) to `for` o
 Declare functions before using them. Try to write small, specific and pure functions, to avoid side effects and improve readability.
 
 http://alistapart.com/article/making-your-javascript-pure
+
+# Variables
+
+Avoid using global variables. Always declare your variables with `var` (or `const`or `let`). Declare all your variables together, at the top of your files and functions.
+
+# Conditions
+
+Always use strict condition operators like `===` instead of `==`.
