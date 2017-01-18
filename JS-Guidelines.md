@@ -117,3 +117,7 @@ Avoid using global variables. Always declare your variables with `var` (or `cons
 # Conditions
 
 Always use strict condition operators like `===` instead of `==`.
+
+# Scroll / Resize events
+
+Use `throttle`and `requestAnimFrame` functions.
