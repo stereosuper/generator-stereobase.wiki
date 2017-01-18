@@ -44,6 +44,6 @@ https://learn.jquery.com/events/event-delegation/
 
 # Loops
 
-Try to use the `map()`, `filter()`, `reduce()` functions instead of loops.
+Try to use the `map()`, `filter()`, `reduce()` functions instead of loops: http://cryto.net/~joepie91/blog/2015/05/04/functional-programming-in-javascript-map-filter-reduce/
 
 When you have to use them, prefer the `foreach` (or `each` in jQuery) to `for` or `while`.
