@@ -1,5 +1,37 @@
 The examples are written in jQuery but the guidelines are also valid in VanillaJS.
 
+# General
+
+- Write self-explanatory code. You should know what a function does by reading its name.
+- When your code get more complex: comment!
+- Don't create DOM elements within a loop
+
+**Bad**
+
+    for(var i = 0; i < 7; i++;){
+        $('body').append('div');
+    }
+
+**Good**
+
+    var i = 0;
+    var divElts;
+    for(i; i < 7; i++){
+        divElts .= '<div></div>';
+    }
+    $('body').append(divElts);
+
+- Chain things:
+
+**Bad**
+
+    $('body').addClass('hello');
+    $('body').happend('Hello!');
+
+**Good**
+
+    $('body').addClass('hello').append('Hello!'); 
+
 # Formatting
 
 Use **camelCase** for naming you variables and functions;
@@ -14,6 +46,8 @@ If you must use a class, add a specific class not used in CSS with the "js-" pre
 https://learn.jquery.com/performance/optimize-selectors/
 
 Prefer the use of the `find()` function.
+
+If you are using the same selector several times, keep it in a variable.
 
 **Bad**
 
