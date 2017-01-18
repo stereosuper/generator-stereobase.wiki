@@ -72,6 +72,10 @@ Use 0 instead of none to specify that a style has no border, and use shorthands 
         transition: 1s ease-in;
     }
 
+## Units
+
+Try avoiding the use of px. Font-size should be in rem or em, margin in em, width in %; don't forget the vh/vw units (for a full height section for example). Px are good in some cases, like gutters.
+
 ## Comments
 
 - Prefer line comments (// in Sass-land) to block comments
