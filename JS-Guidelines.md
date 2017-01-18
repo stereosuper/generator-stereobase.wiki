@@ -25,6 +25,8 @@ Prefer the use of the "find" function.
 
 # Events binding
 
+In jQuery, prefer the "on" function to bind events, rather than "click", "hover"...
+
 Try to delegate all your events binding:
 https://learn.jquery.com/events/event-delegation/
 
