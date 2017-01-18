@@ -4,7 +4,13 @@ A list of useful tools.
 
 - http://yellowlab.tools/
 - https://gtmetrix.com/
+- https://www.webpagetest.org/
 
 # Favicon
 
 - http://realfavicongenerator.net/
+
+# Images
+
+- https://jakearchibald.github.io/svgomg/ (optimisation svg)
+- https://tinypng.com/ (optimisation png/jpg)
