@@ -44,20 +44,26 @@ Put **first the box properties** (display, width, height...), then the **positio
 - Prefer comments on their own line. Avoid end-of-line comments
 - Write detailed comments for code that isn't self-documenting (z-index, compatibility or browser-specific hacks...)
 
-## Border
+## Shorthands
 
-Use 0 instead of none to specify that a style has no border.
+Use 0 instead of none to specify that a style has no border, and use shorthands when you can.
 
 **Bad**
 
     .foo {
+        padding: 20px 30px 40px 30px;
         border: none;
+        margin: 50px 50px 50px 50px;
+        transition: all 1s ease-in;
     }
 
 **Good**
 
     .foo{
+        padding: 20px 30px 40px;
         border: 0;
+        margin: 50px;
+        transition: 1s ease-in;
     }
 
 # SASS
