@@ -2,9 +2,9 @@ The examples are written in jQuery but the guidelines are also valid in VanillaJ
 
 # General
 
-- Write self-explanatory code. You should know what a function does by reading its name.
-- When your code get more complex: comment!
-- Don't create DOM elements within a loop
+- Write **self-explanatory code**. You should know what a function does by reading its name.
+- When your code get more complex: **comment!**
+- **Don't create DOM elements within a loop**
 
 **Bad**
 
@@ -21,7 +21,7 @@ The examples are written in jQuery but the guidelines are also valid in VanillaJ
     }
     $('body').append(divElts);
 
-- Chain things:
+- **Chain things**:
 
 **Bad**
 
@@ -31,6 +31,24 @@ The examples are written in jQuery but the guidelines are also valid in VanillaJ
 **Good**
 
     $('body').addClass('hello').append('Hello!'); 
+
+- **DRY**
+
+**Bad**
+
+    $('.btn').on('click', function(){
+        // Do stuff
+    });
+    $('.link').on('click', function(){
+        // Do the same stuff
+    });
+
+**Good**
+
+    function doStuff(){
+        // Just do it!
+    }
+    $('.btn, .link').on('click', doStuff);
 
 # Formatting
 
