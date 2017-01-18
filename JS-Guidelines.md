@@ -1,3 +1,5 @@
+The examples are written in jQuery but the guidelines are also valid in VanillaJS.
+
 # Selectors
 
 **Use IDs to select elements used in JS**. This is better for performance and as we are not using IDs in CSS, it allows us to see directly in the HTML which elements are used in JS.
@@ -5,6 +7,8 @@
 If you must use a class, add a specific class not used in CSS with the "js-" prefix.
 
 **Avoid excessive specificity**
+
+https://learn.jquery.com/performance/optimize-selectors/
 
 Prefer the use of the "find" function.
 
