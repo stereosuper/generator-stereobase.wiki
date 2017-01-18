@@ -6,8 +6,7 @@ The examples are written in jQuery but the guidelines are also valid in VanillaJ
 
 If you must use a class, add a specific class not used in CSS with the "js-" prefix.
 
-**Avoid excessive specificity**
-
+**Avoid excessive specificity**:
 https://learn.jquery.com/performance/optimize-selectors/
 
 Prefer the use of the "find" function.
