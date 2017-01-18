@@ -47,3 +47,9 @@ https://learn.jquery.com/events/event-delegation/
 Try to use the `map()`, `filter()`, `reduce()` functions instead of loops: http://cryto.net/~joepie91/blog/2015/05/04/functional-programming-in-javascript-map-filter-reduce/
 
 When you have to use them, prefer the `foreach` (or `each` in jQuery) to `for` or `while`.
+
+# Functions
+
+Declare functions before using them. Try to write small, specific and pure functions, to avoid side effects and improve readability.
+
+http://alistapart.com/article/making-your-javascript-pure
