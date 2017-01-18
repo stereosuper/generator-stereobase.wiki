@@ -4,6 +4,7 @@ The examples are written in jQuery but the guidelines are also valid in VanillaJ
 
 - Write **self-explanatory code**. You should know what a function does by reading its name.
 - When your code get more complex: **comment!**
+- Don't use new Object (use `[]` for an array, `{}` for an object...)
 - **Don't create DOM elements within a loop**
 
 **Bad**
