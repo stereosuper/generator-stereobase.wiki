@@ -48,6 +48,8 @@ Put **first the box properties** (display, width, height...), then the **positio
 
 ## Class naming
 
+Your class names should be **as short as possible but as long as necessary**. For example, `.nav` not `.navigation`, `.author` not `.atr`.
+
 Your class name should tell you:
 - what type of thing it does
 - where it can be used
