@@ -120,4 +120,4 @@ Always use strict condition operators like `===` instead of `==`.
 
 # Scroll / Resize events
 
-Use `throttle`and `requestAnimFrame` functions.
+Use `throttle()`and `requestAnimFrame()` functions.
