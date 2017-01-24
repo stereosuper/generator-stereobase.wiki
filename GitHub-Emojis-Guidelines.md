@@ -8,7 +8,7 @@
 
 :books: Import libraries / plugins `:books:`
 
-:racehorse: Performance fix `:racehorse:`
+:rocket: Performance fix `:rocket:`
 
 :fire: Remove files `:fire:`
 
