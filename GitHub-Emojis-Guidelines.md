@@ -12,6 +12,6 @@
 
 :fire: Remove files `:fire:`
 
-:stars: Add images `:stars:`
+:milky_way: Add images `:milky_way:`
 
 :memo: Write documentation `:memo:`
