@@ -1,17 +1,17 @@
 :construction_worker: Generator / npm / gulp / bower `:construction_worker:`
 
-📦 Import base `:package:`
+📦  Import base `:package:`
 
-🎨 Write / modify code `:art:`
+🎨  Write / modify code `:art:`
 
-🐛 Bug fix `:bug:`
+🐛  Bug fix `:bug:`
 
-📚 Import libraries / plugins `:books:`
+📚  Import libraries / plugins `:books:`
 
-🚀 Performance fix `:rocket:`
+🚀  Performance fix `:rocket:`
 
-🔥 Remove files `:fire:`
+🔥  Remove files `:fire:`
 
-🌌 Add images `:milky_way:`
+🌌  Add images `:milky_way:`
 
-📝 Write documentation `:memo:`
+📝  Write documentation `:memo:`
