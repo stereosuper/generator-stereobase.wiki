@@ -1,3 +1,13 @@
+# Plugins
+
+## Popin
+
+http://noelboss.github.io/featherlight/
+
+## Carousel
+
+http://kenwheeler.github.io/slick/
+
 # SEO
 
 ## Social Networks Meta
