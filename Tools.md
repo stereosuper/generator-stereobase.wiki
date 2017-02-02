@@ -5,6 +5,8 @@ A list of useful tools.
 - http://yellowlab.tools/
 - https://gtmetrix.com/
 - https://www.webpagetest.org/
+- https://website.grader.com/
+- https://developers.google.com/speed/pagespeed/insights/
 
 # Favicon
 
