@@ -15,3 +15,5 @@
 🌌  Add images `:milky_way:`
 
 📝  Write documentation `:memo:`
+
+:lock:  Security improvement `:lock:`
