@@ -20,3 +20,4 @@ A list of useful tools.
 # Webfonts
 
 - https://www.fontsquirrel.com/tools/webfont-generator
+- http://www.fontplop.com/
