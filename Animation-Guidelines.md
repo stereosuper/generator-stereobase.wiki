@@ -52,3 +52,18 @@ Animation can help make feedback better by:
 - Collecting and evaluating existing animations as a group with a motion audit can give you valuable insight into how you're currently using animation.
 - The same words you use to describe your brand and its values can be translated into motion to define your brand's motion style.
 - Looking to real-world objects or animals to emulate can also help define what your brand looks like in motion.
+
+## Where Animation Fits in Your Design Process
+
+- Start the animation discussion early.
+- Use storyboards to brainstorm animation ideas quickly early on.
+- Use prototypes and motion mock-ups to test how your animation ideas hold up to interaction and to discuss ideas with your team.
+- Document animation design decisions in your style guide.
+- Keep the communication open and discuss animation ideas and opportunities throughout the project life-cycle.
+
+## Animating Responsibly
+
+When you're trying to create accessible, progressively enhanced web animation, keep the following points in mind:
+- Animation has the potential to be both beneficial and harmful for accessibility. Aim to minimize the harmful potential while maximizing the potential benefits.
+- You can design safer motion for those with vestibular disorders by being purposeful with your animation, offering accurate context cues, and providing an option to reduce motion, if needed.
+- Treat animation as a layer of enhancement that helps make your work more universal and less fragile.
