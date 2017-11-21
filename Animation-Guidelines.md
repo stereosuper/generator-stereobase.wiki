@@ -68,4 +68,5 @@ When you're trying to create accessible, progressively enhanced web animation, k
 - You can design safer motion for those with vestibular disorders by being purposeful with your animation, offering accurate context cues, and providing an option to reduce motion, if needed.
 - Treat animation as a layer of enhancement that helps make your work more universal and less fragile.
 
+
 **This guideline is based on Val Head's "Designing interface animation".**
