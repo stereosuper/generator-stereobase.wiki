@@ -21,3 +21,7 @@ http://schema.org/docs/full.html
 # JavaScript
 
 http://youmightnotneedjquery.com/
+
+## Browserify
+
+http://putaindecode.io/fr/articles/js/browserify/
