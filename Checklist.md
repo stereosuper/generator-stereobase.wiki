@@ -1,0 +1,7 @@
+- [ ] Favicon - https://realfavicongenerator.net/
+- [ ] .htaccess - https://github.com/phanan/htaccess
+- [ ] robots.txt
+- [ ] sitemap
+- [ ] CSS print
+- [ ] CSS no-js
+- [ ] 404
