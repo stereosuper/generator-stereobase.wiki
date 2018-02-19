@@ -1,7 +1,8 @@
 * Upload all the files in /dest to the root of the new server
 * Edit the wp-config.php to change the database credentials
 * Download the database
-* Search and replace the current url by the new. For example, search for "http://localhost" and replace by "http://stereosuper.fr
+* Search and replace the current url by the new. For example, search for "http://localhost" and replace by "http://stereosuper.fr".
+
 In the case of a multisite installation, you also need, after that, to search and replace for the domain name, for exemple: search for "localhost" and replace by "stereosuper.fr".
 * Upload the new database
 
