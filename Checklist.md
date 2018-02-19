@@ -27,7 +27,7 @@
 # SEO
 - [ ] robots.txt
 - [ ] sitemap
-- rel='nofollow' on links that shouldn't be followed by robots (like share links)
+- [ ] rel='nofollow' on links that shouldn't be followed by robots (like share links)
 
 # Accessibility
 - [ ] keyboard navigation + focus styles
