@@ -34,3 +34,9 @@
 - [ ] label for each input
 - [ ] title on links
 - [ ] alt on imgs
+
+# WordPress
+- [ ] configure Yoast SEO
+- [ ] configure EWWW Image Optimizer
+- [ ] configure WP Rocket (then check the .htaccess to add eventually missing good practices)
+- [ ] configure SecuPress
