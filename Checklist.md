@@ -40,3 +40,4 @@
 - [ ] configure EWWW Image Optimizer
 - [ ] configure WP Rocket (then check the .htaccess to add eventually missing good practices)
 - [ ] configure SecuPress
+- [ ] pass debug var to false
