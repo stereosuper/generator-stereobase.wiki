@@ -20,6 +20,7 @@
 # Perfs
 - [ ] .htaccess - https://github.com/phanan/htaccess
 - [ ] CSS + JS minification
+- [ ] Remove Source Maps
 
 ## Testing
 - [ ] https://gtmetrix.com/
